@@ -22,19 +22,19 @@
 
 Выполняем 4 сканирования удаленого хоста:
 
-**sudo nmap -sA 10.10.10.2 **
+** sudo nmap -sA 10.10.10.2 **
 
 ![](/img/nmap_1.png)
 
-**sudo nmap -sT 10.10.10.2 **
+** sudo nmap -sT 10.10.10.2 **
 
 ![](/img/nmap_2.png)
 
-**sudo nmap -sS 10.10.10.2 **
+** sudo nmap -sS 10.10.10.2 **
 
 ![](/img/nmap_3.png)
 
-**sudo nmap -sV 10.10.10.2 **
+** sudo nmap -sV 10.10.10.2 **
 
 ![](/img/nmap_4.png)
 
